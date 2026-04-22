@@ -1,0 +1,175 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* HEADER */
+.header {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 20px 40px;
+    background: #0d1117;
+    color: white;
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+    transition: trasform .35s ease;
+}
+
+.logo:hover{
+    transform: scale(1.8);
+}
+.nav a {
+    color: white;
+    margin-left: 20px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.nav a:hover {
+    color: #f7df1e;
+    border-bottom: 4px solid #f7df1e;
+}
+
+/* HERO */
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 90vh;
+    background-image: url(../IMG/jv.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    color: white;
+    text-align: center;
+}
+
+.hero-text {
+    max-width: 600px;
+}
+
+.hero h1 {
+    font-size: 3rem;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    margin-bottom: 30px;
+    font-size: 1.2rem;
+}
+
+.btn {
+    padding: 15px 30px;
+    background: #f7df1e;
+    color: black;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #d1de93;
+}
+
+/* SECTIONS */
+.section1 {
+    padding: 60px 40px;
+    text-align: center;
+}
+.section {
+    padding: 60px 40px;
+    text-align: center;
+    background: white;
+    color: black;
+}
+
+.section h2 {
+    margin-bottom: 20px;
+    font-size: 2rem;
+}
+
+.section p {
+    max-width: 700px;
+    margin: auto;   
+}
+
+.alt {
+    background: linear-gradient(90deg,rgba(20, 54, 92, 1) 0%, rgba(42, 45, 51, 1) 50%, rgba(173, 183, 199, 1) 100%);
+    color: rgb(74, 74, 226);
+}
+
+/* BENEFICIOS */
+.beneficios-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.beneficio {
+    background: white;
+    padding: 20px;
+    width: 250px;
+    border-radius: 20px;
+    color: #0d1117;
+    transition: trasform 0.35s ease;
+}
+.beneficio:hover{
+    transform: translateY(-8px);
+    background-color: #2171e1;
+    box-shadow: #0d1117;
+}
+
+/* AGENDA */
+.agenda {
+    list-style: none;
+    margin-top: 20px;
+}
+
+.agenda li {
+    margin: 10px 0;
+    font-size: 1.1rem;
+}
+
+/* FORM */
+.form {
+    display: flex;
+    flex-direction: column;
+    max-width: 400px;
+    margin: auto;
+}
+
+.form input {
+    margin-bottom: 15px;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.form button {
+    padding: 15px;
+    background: #111827;
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.form button:hover {
+    background: #2171e1;
+}
+
+/* FOOTER */
+.footer {
+    background: #0d1117;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
